@@ -1,0 +1,18 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# DVC artifacts
+data/raw/housing.csv
+#*.dvc
+.dvc/
+!.dvc
+
+# Environments
+.env
+.venv
+
+# Others
+*.log
+
